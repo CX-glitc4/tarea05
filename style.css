@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #000;
+}
+
+/* Barra superior negra */
+.top-bar {
+    background-color: #000;
+    color: white;
+    padding: 10px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 4px solid #ffd700;
+}
+
+.left-title {
+    font-size: 1.35rem;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.left-title span {
+    color: #ffd700;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffd700;
+}
+
+/* Logo Grande */
+.logo-container {
+    text-align: center;
+    padding: 40px 20px 30px;
+    background-color: white;
+}
+
+.logo-container img {
+    max-width: 420px;
+    width: 100%;
+    height: auto;
+}
+
+/* Caja blanca principal */
+.content-box {
+    max-width: 950px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 40px 60px;
+    border: 3px solid #000;
+    min-height: 500px;
+}
+
+h2 {
+    color: #0000cc;
+    font-size: 1.8rem;
+    margin: 35px 0 15px 0;
+    font-weight: bold;
+}
+
+ol {
+    padding-left: 30px;
+    font-size: 1.2rem;
+    line-height: 1.9;
+}
+
+ol li {
+    margin: 12px 0;
+}
+
+/* Footer */
+footer {
+    background-color: #000;
+    color: #ffd700;
+    text-align: center;
+    padding: 15px;
+    font-size: 1.1rem;
+}
